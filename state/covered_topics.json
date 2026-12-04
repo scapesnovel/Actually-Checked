@@ -550,5 +550,11 @@
     "topic": "Can I trust StockX?",
     "kind": "short",
     "ts": 1796294175
+  },
+  {
+    "slug_root": "are credit card skimming",
+    "topic": "Are credit card skimming scripts using WebRTC safe?",
+    "kind": "long",
+    "ts": 1796394207
   }
 ]

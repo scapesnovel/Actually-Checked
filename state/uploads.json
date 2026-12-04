@@ -635,5 +635,12 @@
     "kind": "short",
     "slug": "can-i-trust-stockx",
     "publish_at": "2026-12-03T22:00:00Z"
+  },
+  {
+    "video_id": "HkOv8MUWMz4",
+    "title": "Are WebRTC Credit Card Skimming Scripts Safe? Truth Exposed",
+    "kind": "long",
+    "slug": "are-credit-card-skimming-scripts-using-webrtc-safe",
+    "publish_at": "2026-12-05T19:00:00Z"
   }
 ]
