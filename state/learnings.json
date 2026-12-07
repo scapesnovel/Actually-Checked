@@ -2,17 +2,16 @@
   "pillar_boost": {
     "money": 1.4,
     "scam": 1.2,
-    "viral": 1.0
+    "viral": 0.8
   },
   "title_patterns_that_work": [
-    "Include '#Shorts' for high discoverability and view velocity",
-    "Focus on financial apps, rewards, and payout validation (e.g., KashKick, Crown Cards, Rocket Money)",
-    "Use direct trust and legitimacy questions ('Is X Legit?', 'Does X Actually Pay?')"
+    "Direct questions asking 'Is [Brand] Legit?' or 'Does [Brand] Actually Pay?'",
+    "Including specific data indicators like 'I Checked the Data' or 'I Checked 57,000 Reviews'",
+    "High-performing short-form content focusing on consumer apps, financial services, and side hustles (e.g., Crown Cards, KashKick, Rocket Money)"
   ],
   "title_patterns_to_avoid": [
-    "Long-form deep dives without a high-demand consumer hook (underperforming median views)",
-    "Vague or purely descriptive titles without clear stakes or personal validation ('I Checked...')",
-    "Overly niche software or corporate policy topics that lack broad consumer appeal"
+    "Vague long-form essays without a clear consumer urgency angle",
+    "Overly broad tech or corporate policy topics that lack immediate financial stakes for the viewer"
   ],
-  "notes": "Shorts heavily outperform long-form videos in view counts, particularly when addressing popular consumer finance apps, sweepstakes, and legitimacy checks (e.g., KashKick, Crown Cards, Rocket Money). Long-form videos struggle significantly to cross the median threshold unless paired with massive search intent or polarizing consumer topics."
+  "notes": "Shorts significantly outperform long-form videos in view counts, particularly when addressing popular consumer apps, money-making platforms, and direct legitimacy checks. Titles featuring concrete numbers, data references, and high-interest brand names drive the highest engagement."
 }
