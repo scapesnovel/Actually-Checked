@@ -1,17 +1,20 @@
 {
   "pillar_boost": {
-    "money": 1.4,
+    "money": 2.4,
     "scam": 1.2,
-    "viral": 0.8
+    "viral": 0.6
   },
   "title_patterns_that_work": [
-    "Direct questions asking 'Is [Brand] Legit?' or 'Does [Brand] Actually Pay?'",
-    "Including specific data indicators like 'I Checked the Data' or 'I Checked 57,000 Reviews'",
-    "High-performing short-form content focusing on consumer apps, financial services, and side hustles (e.g., Crown Cards, KashKick, Rocket Money)"
+    "Does [Platform] Actually Pay? I Checked the Data... #Shorts",
+    "Is [App] Actually Legit? (I Checked) #Shorts",
+    "Should I Trust [Brand/App]? (I Checked) #Shorts",
+    "Can You Trust [Service]? (I Checked The Data) #Shorts"
   ],
   "title_patterns_to_avoid": [
-    "Vague long-form essays without a clear consumer urgency angle",
-    "Overly broad tech or corporate policy topics that lack immediate financial stakes for the viewer"
+    "Overly technical or security-dense jargon (e.g., 'TLS Backdoor', 'WebRTC Credit Card Skimming Scripts')",
+    "Vague dramatic phrasing without brand pull (e.g., '...Here Is What They Hide', 'Truth Exposed')",
+    "Testing niche or low-intent e-commerce storefronts (e.g., 'Billy J Boutique', 'DKOldies Retro Store')",
+    "Publishing investigative audits purely as long-form without Shorts companion hooks"
   ],
-  "notes": "Shorts significantly outperform long-form videos in view counts, particularly when addressing popular consumer apps, money-making platforms, and direct legitimacy checks. Titles featuring concrete numbers, data references, and high-interest brand names drive the highest engagement."
+  "notes": "Shorts centered on earning apps, payouts, and fintech (Crown Cards, KashKick, Rocket Money) drive 10x-50x above median views (up to 1,164 views vs. 17 median). Long-form investigative videos heavily underperform algorithmically (averaging 5-28 views) regardless of topic. Double down on Shorts auditing money-making claims and finance tools using concise '(I Checked)' validation phrasing."
 }
