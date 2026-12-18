@@ -640,5 +640,11 @@
     "topic": "Is Survey X real or fake?",
     "kind": "long",
     "ts": 1797595340
+  },
+  {
+    "slug_root": "is ab funds a",
+    "topic": "Is AB Funds a scam?",
+    "kind": "short",
+    "ts": 1797606891
   }
 ]
