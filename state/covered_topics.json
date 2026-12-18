@@ -634,5 +634,11 @@
     "topic": "Does DraftKings actually pay out?",
     "kind": "short",
     "ts": 1797520908
+  },
+  {
+    "slug_root": "is survey x real",
+    "topic": "Is Survey X real or fake?",
+    "kind": "long",
+    "ts": 1797595340
   }
 ]
