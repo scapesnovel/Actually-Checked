@@ -652,5 +652,11 @@
     "topic": "Does the U Speak We Pay app actually pay?",
     "kind": "short",
     "ts": 1797690702
+  },
+  {
+    "slug_root": "should i trust persona",
+    "topic": "Should I trust Persona with my ID?",
+    "kind": "short",
+    "ts": 1797778138
   }
 ]
