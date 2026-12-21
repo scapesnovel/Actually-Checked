@@ -658,5 +658,11 @@
     "topic": "Should I trust Persona with my ID?",
     "kind": "short",
     "ts": 1797778138
+  },
+  {
+    "slug_root": "is p-bandai legit?",
+    "topic": "Is P-Bandai legit?",
+    "kind": "short",
+    "ts": 1797876468
   }
 ]
