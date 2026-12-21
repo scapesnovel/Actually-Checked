@@ -1,20 +1,17 @@
 {
   "pillar_boost": {
-    "money": 2.4,
-    "scam": 1.2,
-    "viral": 0.6
+    "money": 0.8,
+    "scam": 1.4,
+    "viral": 1.1
   },
   "title_patterns_that_work": [
-    "Does [Platform] Actually Pay? I Checked the Data... #Shorts",
-    "Is [App] Actually Legit? (I Checked) #Shorts",
-    "Should I Trust [Brand/App]? (I Checked) #Shorts",
-    "Can You Trust [Service]? (I Checked The Data) #Shorts"
+    "Use the format 'Is [Brand] Legit? I Checked The Data' for high-curiosity tech and retail topics",
+    "Leverage the '#Shorts' format aggressively as short-form videos significantly outperform long-form medians in this channel's dataset",
+    "Include specific data points or review counts (e.g., 'I Checked 290,000 Reviews') to boost credibility and intrigue"
   ],
   "title_patterns_to_avoid": [
-    "Overly technical or security-dense jargon (e.g., 'TLS Backdoor', 'WebRTC Credit Card Skimming Scripts')",
-    "Vague dramatic phrasing without brand pull (e.g., '...Here Is What They Hide', 'Truth Exposed')",
-    "Testing niche or low-intent e-commerce storefronts (e.g., 'Billy J Boutique', 'DKOldies Retro Store')",
-    "Publishing investigative audits purely as long-form without Shorts companion hooks"
+    "Avoid vague or overly academic phrasing like 'Does H&R Block Software Install a TLS Backdoor?' which yields near-zero views",
+    "Avoid long-form deep dives without a high-demand consumer brand focus, as current long-form videos heavily underperform the median"
   ],
-  "notes": "Shorts centered on earning apps, payouts, and fintech (Crown Cards, KashKick, Rocket Money) drive 10x-50x above median views (up to 1,164 views vs. 17 median). Long-form investigative videos heavily underperform algorithmically (averaging 5-28 views) regardless of topic. Double down on Shorts auditing money-making claims and finance tools using concise '(I Checked)' validation phrasing."
+  "notes": "Shorts drastically outperform long-form content on this channel, with multiple Shorts exceeding 150-200 views while long-form videos mostly hover in single digits. Content investigating consumer brands, scams, and trustworthiness ('Is X Legit?') drive the best engagement."
 }
