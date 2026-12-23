@@ -676,5 +676,11 @@
     "topic": "Does PlayOut actually pay?",
     "kind": "long",
     "ts": 1798031331
+  },
+  {
+    "slug_root": "does cloaked really work?",
+    "topic": "Does Cloaked really work?",
+    "kind": "short",
+    "ts": 1798041619
   }
 ]

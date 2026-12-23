@@ -782,5 +782,12 @@
     "kind": "long",
     "slug": "does-playout-actually-pay",
     "publish_at": "2026-12-24T19:00:00Z"
+  },
+  {
+    "video_id": "pnRa9NqrJyw",
+    "title": "Does Cloaked Actually Work? I Checked #Shorts",
+    "kind": "short",
+    "slug": "does-cloaked-really-work",
+    "publish_at": "2026-12-23T22:00:00Z"
   }
 ]
