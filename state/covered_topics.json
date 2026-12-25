@@ -688,5 +688,11 @@
     "topic": "Is Z-Library legit?",
     "kind": "long",
     "ts": 1798204002
+  },
+  {
+    "slug_root": "should i trust stubhub?",
+    "topic": "Should I trust StubHub?",
+    "kind": "short",
+    "ts": 1798214303
   }
 ]
