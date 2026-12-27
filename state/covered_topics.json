@@ -694,5 +694,11 @@
     "topic": "Should I trust StubHub?",
     "kind": "short",
     "ts": 1798214303
+  },
+  {
+    "slug_root": "should i trust claude",
+    "topic": "Should I trust Claude for Gmail?",
+    "kind": "short",
+    "ts": 1798385707
   }
 ]
