@@ -1,17 +1,17 @@
 {
   "pillar_boost": {
     "money": 0.8,
-    "scam": 1.4,
-    "viral": 1.1
+    "scam": 1.5,
+    "viral": 1.2
   },
   "title_patterns_that_work": [
-    "Use the format 'Is [Brand] Legit? I Checked The Data' for high-curiosity tech and retail topics",
-    "Leverage the '#Shorts' format aggressively as short-form videos significantly outperform long-form medians in this channel's dataset",
-    "Include specific data points or review counts (e.g., 'I Checked 290,000 Reviews') to boost credibility and intrigue"
+    "Using '#Shorts' for investigative claims (e.g., 'Is [Brand] Legit? I Checked The Data #Shorts')",
+    "Direct consumer skepticism hooks (e.g., 'Does [Product] Actually Work? (I Checked The Evidence)')",
+    "High-volume data claims (e.g., 'I Checked 76,000 Reviews...')"
   ],
   "title_patterns_to_avoid": [
-    "Avoid vague or overly academic phrasing like 'Does H&R Block Software Install a TLS Backdoor?' which yields near-zero views",
-    "Avoid long-form deep dives without a high-demand consumer brand focus, as current long-form videos heavily underperform the median"
+    "Long-form deep dives with low search intent (e.g., general AI or niche software without immediate consumer financial risk)",
+    "Pure statement titles without an investigative or verification hook"
   ],
-  "notes": "Shorts drastically outperform long-form content on this channel, with multiple Shorts exceeding 150-200 views while long-form videos mostly hover in single digits. Content investigating consumer brands, scams, and trustworthiness ('Is X Legit?') drive the best engagement."
+  "notes": "Shorts significantly outperform long-form videos across the board, with investigative consumer fraud/legitimacy checks (especially involving popular tech, e-commerce, or gig apps like T-Launcher, G2A, and Eldorado.gg) capturing the highest view counts."
 }
